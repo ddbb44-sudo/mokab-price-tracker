@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:42:30.445843+00:00",
+  "generated_at": "2026-12-01T22:10:43.605446+00:00",
   "products": {
     "1857906077": {
       "name": "سكوتر الكهربائي NAVEE V25i Pro بسرعة 25 كم/ساعة وموتور 300 واط",
@@ -166,7 +166,7 @@
       "regular_price": 699.0,
       "on_offer": false,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "اكسسوارات السيارة",
       "categories": [
         "اكسسوارات السيارة",
@@ -199,7 +199,7 @@
       "regular_price": 699.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات السيارة",
       "categories": [
         "اكسسوارات السيارة",
@@ -719,7 +719,7 @@
       "regular_price": 299.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات السيارة",
       "categories": [
         "اكسسوارات السيارة",
@@ -767,7 +767,7 @@
       "regular_price": 29.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ملحقات منوعة",
       "categories": [
         "ملحقات منوعة",
@@ -1998,7 +1998,7 @@
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -2520,7 +2520,7 @@
       "regular_price": 29.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -3049,9 +3049,9 @@
     },
     "1349898112": {
       "name": "استكشف فوجي فيلم كاميرا انستاكس ميني ايفو ابيض",
-      "price": 699.0,
+      "price": 899.0,
       "regular_price": 899.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -4612,7 +4612,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -7770,9 +7770,9 @@
     },
     "2095106547": {
       "name": "اشتر طابعة فوجي فيلم ميني لينك 3 وردي الفورية صور ممتعة",
-      "price": 499.0,
+      "price": 649.0,
       "regular_price": 649.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -9340,7 +9340,7 @@
       "regular_price": 699.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الأجهزة الإلكترونية",
       "categories": [
         "الأجهزة الإلكترونية",
@@ -10145,7 +10145,7 @@
       "regular_price": 999.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -10791,9 +10791,9 @@
     },
     "608377778": {
       "name": "كاميرا فوجي فيلم انستاكس ميني فورية",
-      "price": 699.0,
+      "price": 899.0,
       "regular_price": 899.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -13195,7 +13195,7 @@
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -13373,7 +13373,7 @@
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -13998,7 +13998,7 @@
     "113595431": {
       "name": "تسوق سلك AceFast تايب سي إلى يو اس بي بطول 1.2م - جودة عالية - ابيض",
       "price": 9.0,
-      "regular_price": 25.0,
+      "regular_price": 29.0,
       "on_offer": true,
       "currency": "SAR",
       "availability": "out of stock",
@@ -14482,9 +14482,9 @@
     },
     "1214006161": {
       "name": "كاميرا dji action 6 Osmo ادفنشر كومبو تصوير احترافي",
-      "price": 1859.0,
+      "price": 2219.01,
       "regular_price": 2219.01,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "معدات التصوير",
@@ -15443,7 +15443,7 @@
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "كفرات ايباد",
       "categories": [
         "كفرات ايباد",
@@ -17211,7 +17211,7 @@
     "1640780032": {
       "name": "سلك AceFast مايكرو بطول 1.2 متر باللون الأبيض - تسوق اونلاين",
       "price": 9.0,
-      "regular_price": 15.0,
+      "regular_price": 19.0,
       "on_offer": true,
       "currency": "SAR",
       "availability": "out of stock",
@@ -18315,9 +18315,9 @@
     },
     "181111006": {
       "name": "استكشف مكينة قهوة تركية أرزوم أوكا أبيض ذهبي شكل فاخر",
-      "price": 999.01,
+      "price": 1299.01,
       "regular_price": 1299.01,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "ركن القهوة",
@@ -18606,9 +18606,9 @@
     },
     "1862202013": {
       "name": "اشتر خلاط شيك ان أرزوم أوكا لخلط سريع بدون تكتل وسهل التنظيف",
-      "price": 159.0,
+      "price": 199.0,
       "regular_price": 199.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ركن القهوة",
@@ -18717,9 +18717,9 @@
     },
     "1878708075": {
       "name": "اشتر مكينة قهوة تركية أوكا أسود فضي قهوة سريعة وكريما",
-      "price": 999.01,
+      "price": 1299.01,
       "regular_price": 1299.01,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "ركن القهوة",
@@ -18987,9 +18987,9 @@
     },
     "192494710": {
       "name": "اشتر مكينة قهوة تركية أوكا ايليت أسود ذهبي قهوة ثابتة",
-      "price": 999.01,
+      "price": 1299.01,
       "regular_price": 1299.01,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "ركن القهوة",
@@ -21710,7 +21710,7 @@
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات ايباد",
       "categories": [
         "كفرات ايباد",
@@ -22187,7 +22187,7 @@
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ايفون 16 واكسسواراته",
       "categories": [
         "ايفون 16 واكسسواراته",
@@ -22597,7 +22597,7 @@
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات الأجهزة",
       "categories": [
         "كفرات الأجهزة",
@@ -22880,9 +22880,9 @@
     },
     "589100750": {
       "name": "اشتر كاميرا DJI اوسمو 360 ستاندرد كومبو تصوير بجودة عالية",
-      "price": 1589.0,
+      "price": 1990.01,
       "regular_price": 1990.01,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -22896,9 +22896,9 @@
     },
     "594219785": {
       "name": "اشتر كاميرا DJI اوسمو 360 ادفنشر كومبو تصوير شامل بجودة",
-      "price": 1999.0,
+      "price": 2689.0,
       "regular_price": 2689.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -23048,7 +23048,7 @@
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ايفون 16 واكسسواراته",
       "categories": [
         "ايفون 16 واكسسواراته",
@@ -23077,9 +23077,9 @@
     },
     "624413522": {
       "name": "اشتر علبة هدايا كاميرا فوجي فيلم انستاكس ميني 12 بنفسجي",
-      "price": 449.01,
+      "price": 579.0,
       "regular_price": 579.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "معدات التصوير",
@@ -24036,7 +24036,7 @@
     "776016258": {
       "name": "سلك AceFast تايب سي إلى يو اس بي 60 واط بطول 1.2 متر - تسوق اونلاين",
       "price": 9.0,
-      "regular_price": 25.0,
+      "regular_price": 29.0,
       "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
@@ -25801,9 +25801,9 @@
     },
     "1069171774": {
       "name": "استكشف مكينة اسبريسو أرزوم أوكا 4 انواع قهوة عملية وسريعة",
-      "price": 599.0,
+      "price": 899.0,
       "regular_price": 899.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ركن القهوة",
@@ -25967,9 +25967,9 @@
     },
     "1098197779": {
       "name": "علبة هدايا انستاكس ميني 12 فوجي فيلم",
-      "price": 449.01,
+      "price": 579.0,
       "regular_price": 579.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "معدات التصوير",
@@ -26619,7 +26619,7 @@
       "regular_price": 699.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -27630,7 +27630,7 @@
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -28374,7 +28374,7 @@
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات ايربودز",
       "categories": [
         "اكسسوارات ايربودز",
@@ -28752,9 +28752,9 @@
     },
     "1539940743": {
       "name": "كاميرا وطابعة فوجي فيلم انستاكس ميني فورية",
-      "price": 899.0,
+      "price": 1099.0,
       "regular_price": 1099.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -29851,7 +29851,7 @@
       "regular_price": 269.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -32181,7 +32181,7 @@
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -33205,7 +33205,7 @@
       "regular_price": 169.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -33491,7 +33491,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات الأجهزة",
       "categories": [
         "كفرات الأجهزة",
@@ -33824,9 +33824,9 @@
     },
     "366414262": {
       "name": "اشتر مكينة قهوة تركية أرزوم أوكا أبيض فضي قهوة سريعة",
-      "price": 999.01,
+      "price": 1299.01,
       "regular_price": 1299.01,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "ركن القهوة",
@@ -33922,7 +33922,7 @@
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات ايباد",
       "categories": [
         "كفرات ايباد",
@@ -35976,9 +35976,9 @@
     },
     "721041100": {
       "name": "استكشف مكينة اسبريسو أرزوم أوكا 4 انواع قهوة تحضير سريع",
-      "price": 599.0,
+      "price": 899.0,
       "regular_price": 899.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ركن القهوة",
@@ -36363,7 +36363,7 @@
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات الأجهزة",
       "categories": [
         "كفرات الأجهزة",
@@ -39305,7 +39305,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات الأجهزة",
       "categories": [
         "كفرات الأجهزة",
@@ -39356,7 +39356,7 @@
       "regular_price": 399.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات السيارة",
       "categories": [
         "اكسسوارات السيارة",
@@ -39864,10 +39864,10 @@
     "1358735146": {
       "name": "سلك AceFast مايكرو USB بطول 1.2 متر أسود - سرعة شحن - تسوق اونلاين",
       "price": 9.0,
-      "regular_price": 15.0,
+      "regular_price": 19.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -39945,7 +39945,7 @@
       "regular_price": 459.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ملحقات الصوت",
       "categories": [
         "ملحقات الصوت",
@@ -40601,7 +40601,7 @@
       "regular_price": 499.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ملحقات الصوت",
       "categories": [
         "ملحقات الصوت",
@@ -40612,9 +40612,9 @@
     },
     "1482564621": {
       "name": "اشتر مكينة قهوة تركية أوكا 5 اكواب تحضير سريع وطعم غني",
-      "price": 169.0,
+      "price": 399.0,
       "regular_price": 399.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "ركن القهوة",
@@ -42769,9 +42769,9 @@
     },
     "1803434402": {
       "name": "اشتر مكينة قهوة تركية أوكا ايليت أبيض تحكم أسهل وطعم",
-      "price": 999.01,
+      "price": 1599.01,
       "regular_price": 1599.01,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "ركن القهوة",
@@ -43782,9 +43782,9 @@
     },
     "1971085461": {
       "name": "استكشف مكينة قهوة تركية أوكا ايليت أسود تحضير سريع",
-      "price": 999.01,
+      "price": 1599.01,
       "regular_price": 1599.01,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ركن القهوة",
@@ -44066,7 +44066,7 @@
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "مسكات الجوال",
       "categories": [
         "مسكات الجوال",
@@ -44977,9 +44977,9 @@
     },
     "22108391": {
       "name": "اشتر ترايبود DJI اوسمو موبايل 8 لثبات تصوير احترافي",
-      "price": 519.0,
+      "price": 589.0,
       "regular_price": 589.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "معدات التصوير",
@@ -49677,9 +49677,9 @@
     },
     "973760544": {
       "name": "كاميرا وطابعة ميني ايفو من فوجي فيلم فورية هجينة (روز)",
-      "price": 899.0,
+      "price": 1099.0,
       "regular_price": 1099.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -53579,7 +53579,7 @@
       "regular_price": 349.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -54369,7 +54369,7 @@
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات الأجهزة",
       "categories": [
         "كفرات الأجهزة",
@@ -55000,7 +55000,7 @@
       "regular_price": 829.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ملحقات الصوت",
       "categories": [
         "ملحقات الصوت",
@@ -55187,9 +55187,9 @@
     },
     "1864183714": {
       "name": "كاميرا بني وطابعة Instax Mini Evo الفورية الهجينة",
-      "price": 899.0,
+      "price": 1099.0,
       "regular_price": 1099.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -55668,7 +55668,7 @@
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "شنط ومحافظ",
       "categories": [
         "شنط ومحافظ",
@@ -56384,9 +56384,9 @@
     },
     "2077228925": {
       "name": "اشتر مكينة قهوة تركية أرزوم أوكا ريتش برو بلس رغوة أغنى",
-      "price": 449.01,
+      "price": 799.0,
       "regular_price": 799.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ركن القهوة",
@@ -56675,7 +56675,7 @@
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كيبل ايفون Lightning",
       "categories": [
         "كيبل ايفون Lightning",
@@ -57394,9 +57394,9 @@
     },
     "297445253": {
       "name": "كاميرا فوجي فيلم إنستاكس وايد ايفو هجينة فورية اسود",
-      "price": 1399.0,
+      "price": 1999.0,
       "regular_price": 1999.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -62563,7 +62563,7 @@
       "regular_price": 189.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "كفرات وحماية الشاشة",
       "categories": [
         "كفرات وحماية الشاشة",
@@ -62693,7 +62693,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "حماية شاشة الأجهزة",
       "categories": [
         "حماية شاشة الأجهزة"
@@ -65739,7 +65739,7 @@
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -65798,9 +65798,9 @@
     },
     "1649864246": {
       "name": "اشتر طابعة فوجي فيلم ميني لينك 3 فورية أخضر ذكريات فورية",
-      "price": 499.0,
+      "price": 649.0,
       "regular_price": 649.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -67773,7 +67773,7 @@
       "regular_price": 369.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -69500,9 +69500,9 @@
     },
     "308388411": {
       "name": "كاميرا فوجي انستاكس ميني فورية ليبلاي",
-      "price": 699.0,
+      "price": 899.0,
       "regular_price": 899.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -69552,7 +69552,7 @@
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -70073,9 +70073,9 @@
     },
     "394326257": {
       "name": "اشتر مكينة قهوة تركية أرزوم أوكا ريتش برو بلس رغوة كثيفة",
-      "price": 449.01,
+      "price": 799.0,
       "regular_price": 799.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ركن القهوة",
@@ -70595,9 +70595,9 @@
     },
     "47432712": {
       "name": "اشتر علبة هدايا كاميرا فوجي فيلم انستاكس ميني 12",
-      "price": 449.01,
+      "price": 579.0,
       "regular_price": 579.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -71735,9 +71735,9 @@
     },
     "65431952": {
       "name": "اشتر مكينة اسبريسو أرزوم أوكا 6 انواع قهوة طعم باريستا",
-      "price": 1399.0,
+      "price": 2299.0,
       "regular_price": 2299.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "ركن القهوة",
@@ -73985,7 +73985,7 @@
       "regular_price": 169.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
