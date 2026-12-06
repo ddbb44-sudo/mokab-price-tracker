@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:24:49.543160+00:00",
+  "generated_at": "2026-12-06T14:47:18.027000+00:00",
   "products": {
     "1857906077": {
       "name": "سكوتر الكهربائي NAVEE V25i Pro بسرعة 25 كم/ساعة وموتور 300 واط",
@@ -146,7 +146,7 @@
     },
     "200970822": {
       "name": "ستاند جوال اسود ماج سيف بيسوس برو للسيارة بأفضل سعر",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -195,7 +195,7 @@
     },
     "2129935165": {
       "name": "تسوق كاميرا سيارة داش كام A800SE بدقة 4K أمامية وخلفية من 70mai",
-      "price": 449.01,
+      "price": 448.99,
       "regular_price": 699.0,
       "on_offer": true,
       "currency": "SAR",
@@ -259,7 +259,7 @@
     },
     "1426973678": {
       "name": "مظلة سيارة بيسوس داخلية متنقلة قابله للطي واقية من الشمس",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -309,7 +309,7 @@
     },
     "796086525": {
       "name": "منصة شحن للسيارة راف باور كومبو شاحن سيارة مع كيبل لايتنينق وحامل جوال",
-      "price": 49.0,
+      "price": 79.01,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -731,7 +731,7 @@
     },
     "17841321": {
       "name": "حامل موبايل مغناطيس ماج برو من بيسوس - أسود",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -763,7 +763,7 @@
     },
     "752758007": {
       "name": "تسوق قطعة تعليق بيسوس 4 قطع اونلاين في السعودية",
-      "price": 5.0,
+      "price": 9.0,
       "regular_price": 29.0,
       "on_offer": true,
       "currency": "SAR",
@@ -962,7 +962,7 @@
     },
     "100700124": {
       "name": "اشتري حماية شاشة ايفون 17 برو ماكس ArmorPro ستيكر مطفي عازل للتوهج في",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -1668,7 +1668,7 @@
     },
     "1119781788": {
       "name": "كفر ايفون 17 برو Alot ماج سيف لون ازرق حماية متينة",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -1961,7 +1961,7 @@
     },
     "1163035004": {
       "name": "حماية شاشة زجاجية خصوصية ArmorPro ايفون 16 برو",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -2082,9 +2082,9 @@
     },
     "118583099": {
       "name": "تسوق ميكروفونات سارامونيك االترا مزودجة لاسلكية 32 بايت - أبيض بأسعار",
-      "price": 999.01,
+      "price": 749.0,
       "regular_price": 999.01,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -2271,7 +2271,7 @@
     },
     "1219846536": {
       "name": "تسوق شنطة يد صغيرة دريب رمادية بجودة عالية وبأسعار منافسة الآن!",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -2318,7 +2318,7 @@
     },
     "1227684459": {
       "name": "اشتر شاحن جداري جودا موبي 70 واط 3 منافذ تايب سي شحن متعدد",
-      "price": 119.0,
+      "price": 99.0,
       "regular_price": 169.0,
       "on_offer": true,
       "currency": "SAR",
@@ -2685,7 +2685,7 @@
     },
     "1289589785": {
       "name": "تسوق بطارية متنقلة JODA MaqQ 10000 ملي أمبير مع شاحن لاسلكي",
-      "price": 169.0,
+      "price": 149.01,
       "regular_price": 299.0,
       "on_offer": true,
       "currency": "SAR",
@@ -3181,7 +3181,7 @@
     },
     "1373441093": {
       "name": "استمتع بكفر حماية ايفون 17 برو ماكس غلامور ماج اسود",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -3621,7 +3621,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات الأجهزة",
       "categories": [
         "كفرات الأجهزة",
@@ -4174,7 +4174,7 @@
     },
     "1552193682": {
       "name": "افضل كفر ايفون 17 برو ماكس شفاف ماج سيف ArmorPro حماية",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -4300,7 +4300,7 @@
     },
     "1568362801": {
       "name": "وسادة رقبة للسيارة كومفرت رايد - مسند رقبة برتقالي من بيسوس",
-      "price": 49.0,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -4427,7 +4427,7 @@
     },
     "1584874130": {
       "name": "شاحن راف باور 30 واط جداري بمنفذ تايب سي - ابيض",
-      "price": 49.0,
+      "price": 39.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -4557,9 +4557,9 @@
     },
     "1605994473": {
       "name": "ميكروفون للجوال سارامونيك بمدخل لايتنينق للأيفون U1A  3.5 مم",
-      "price": 289.0,
+      "price": 199.0,
       "regular_price": 289.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ملحقات الصوت",
@@ -4608,7 +4608,7 @@
     },
     "1611957939": {
       "name": "تسوق ستاند جوال AceFast D20 القابل للطي في السيارة - رمادي رائع",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -4686,7 +4686,7 @@
     },
     "1621413691": {
       "name": "تسوق حامل مغناطيسي وشاحن لاسلكي بيسوس الأسود - أداء متميز!",
-      "price": 79.01,
+      "price": 99.0,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -5275,7 +5275,7 @@
     },
     "1707595700": {
       "name": "تسوق توصيلة بيلكن 6 منافذ طاقه بمنفذين USB اونلاين في السعودية",
-      "price": 119.0,
+      "price": 129.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -6378,7 +6378,7 @@
     },
     "1888187819": {
       "name": "بطارية متنقلة JODA سعة 10000 ملي امبير قوة 22.5 واط اسود",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -6568,7 +6568,7 @@
     },
     "1919601102": {
       "name": "تسوق كيبل ابل تايب سي قماشي 2 متر اونلاين في السعودية",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -6583,7 +6583,7 @@
     },
     "1921672615": {
       "name": "مكنسة كهربائية صغيرة شحن ذكية لاسلكية للسيارة من بيسوس بقوة 15000 باسك",
-      "price": 159.0,
+      "price": 179.0,
       "regular_price": 299.0,
       "on_offer": true,
       "currency": "SAR",
@@ -6712,7 +6712,7 @@
     },
     "1939062038": {
       "name": "سلك AceFast C14-04 يو اس بي الى تايب سي",
-      "price": 15.0,
+      "price": 19.0,
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
@@ -6795,7 +6795,7 @@
     },
     "1952648590": {
       "name": "تسوق حماية شاشة ايفون 17 برو AmazingThing زجاجية كاملة بأطراف سوداء",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -6955,7 +6955,7 @@
     },
     "1977489221": {
       "name": "تسوق ستاند جوال AceFast ماج سيف القابل للطي والدوران 360 درجة - رمادي",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -7065,7 +7065,7 @@
     },
     "1992438689": {
       "name": "تسوق ستاند دريب شفط مغناطيسي للجوال قابل للدوران 360 درجة - أبيض",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -7325,7 +7325,7 @@
     },
     "2034157379": {
       "name": "وسادة كومفورت رايد بيسوس مسند رقبة للسيارة - ازرق",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -7409,7 +7409,7 @@
     },
     "2044099773": {
       "name": "تسوق كفر AmazingThing تيتان برو للايباد 11 - ازرق بتصميم أنيق وجودة",
-      "price": 89.0,
+      "price": 99.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -7470,9 +7470,9 @@
     },
     "2053365276": {
       "name": "داش كام 70mai A810 كاميرا امامية بدقة 4K وخلفية بدقة 1080P",
-      "price": 649.0,
+      "price": 599.0,
       "regular_price": 649.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "كاميرات السيارة",
@@ -7724,9 +7724,9 @@
     },
     "2090180016": {
       "name": "تسوق ميكروفونات سارامونيك االترا مزودجة لاسلكية 32 بايت - اسود بأسعار",
-      "price": 999.01,
+      "price": 749.0,
       "regular_price": 999.01,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -8029,7 +8029,7 @@
     },
     "2130988969": {
       "name": "تسوق بطارية بيلكن 30 واط بسعة 20000 ملي أمبير مع سلك تايب سي - أسود",
-      "price": 99.0,
+      "price": 109.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -8123,7 +8123,7 @@
     },
     "2145787317": {
       "name": "استكشف كفر شفاف ايفون 17 برو ArmorPro ماج سيف نحيف وآمن",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -8235,7 +8235,7 @@
     },
     "232094608": {
       "name": "سلك AceFast C14-03 تايب سي الى تايب سي",
-      "price": 15.0,
+      "price": 19.0,
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
@@ -8553,7 +8553,7 @@
     },
     "277299141": {
       "name": "مكبر صوت لاسلكي AeQur V2 من بيسوس - ابيض",
-      "price": 69.0,
+      "price": 89.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -8663,7 +8663,7 @@
     },
     "293034014": {
       "name": "اشتري شاحن سيارة JODA CarFlex 60 واط مع سلك تايب سي مدمج",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -9220,7 +9220,7 @@
     },
     "371608395": {
       "name": "اشتر ميزان رقمي دقيق لقياس الوزن من iStep بسعر مميز",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
@@ -9252,7 +9252,7 @@
     },
     "375995055": {
       "name": "كيبل جودا تايب سي سيليكون 60 واط - وردي",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -9336,7 +9336,7 @@
     },
     "384349245": {
       "name": "كاميرا داش كام 70mai A500S-1 امامية وخلفية بدقة 2K",
-      "price": 349.0,
+      "price": 399.0,
       "regular_price": 699.0,
       "on_offer": true,
       "currency": "SAR",
@@ -9368,7 +9368,7 @@
     },
     "389312022": {
       "name": "استكشف سماعة بيلكن ساوندفورم كلير فيت لاسلكية أسود راحة سمع",
-      "price": 99.0,
+      "price": 119.0,
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
@@ -9559,7 +9559,7 @@
     },
     "421607957": {
       "name": "سلك تايب سي شحن سريع JODA 60 واط بطول 1 متر - ازرق، احصل عليه الآن!",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -9610,7 +9610,7 @@
     },
     "42754162": {
       "name": "تسوق كفر AmazingThing Switch 2 الشفاف الأصلي بأفضل الأسعار الآن!",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -9675,7 +9675,7 @@
     },
     "4361460": {
       "name": "سلك تايب سي قوي JODA سيليكون 60 واط بطول 1 متر - اشترِ الآن!",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -9853,7 +9853,7 @@
     },
     "466620008": {
       "name": "تسوق ترايبود ذكي تيلسين لتتبع الحركة التلقائي بأفضل الأسعار الآن!",
-      "price": 109.0,
+      "price": 129.0,
       "regular_price": 159.0,
       "on_offer": true,
       "currency": "SAR",
@@ -10429,7 +10429,7 @@
     },
     "548798454": {
       "name": "تسوق كفر حماية ايفون 17 برو ماكس AmazingThing مع مسكة وستاند - أسود",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -10525,7 +10525,7 @@
     },
     "561826428": {
       "name": "كفر حماية Alot نوبل للايفون 17 برو - برتقالي",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -10575,7 +10575,7 @@
     },
     "573005263": {
       "name": "كفر حماية كاملة ايفون 17 برو ماكس AmazingThing مينمال ماج سيف - وردي",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -10609,7 +10609,7 @@
     },
     "580107487": {
       "name": "شاحن سيارة راف باور 100 واط بمنفذين تايب سي ومنفذ يو اس بي",
-      "price": 119.0,
+      "price": 99.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -11065,7 +11065,7 @@
     },
     "658145796": {
       "name": "سوار ساعة ابل تيتان سويفت من AmazingThing - تسوق اونلاين",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -11511,7 +11511,7 @@
     },
     "735183621": {
       "name": "كفر حماية ماج سيف تيتان مقاوم للصدمات للايفون 16 برو ماكس - رمادي",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -11721,7 +11721,7 @@
     },
     "775933355": {
       "name": "قاعدة تثبت على الديكور مع قاعدة شفط بيسوس - اسود - تسوق اونلاين",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -12364,7 +12364,7 @@
     },
     "88090493": {
       "name": "اشتر كفر شفاف ايفون 17 برو ArmorPro D30 ماج سيف حماية قوية",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -12520,7 +12520,7 @@
     },
     "904689918": {
       "name": "كفر حماية ماج سيف تيتان مقاوم للصدمات للايفون 16 برو ماكس - روز جولد",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -12753,7 +12753,7 @@
     },
     "939772727": {
       "name": "تسوق حماية شاشة ايفون 17 برو ArmorPro زجاجية خصوصية بأفضل الأسعار",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -12968,9 +12968,9 @@
     },
     "969507504": {
       "name": "سوار ساعة ابل AMAZINGthing مقاس 41 قماشي بني",
-      "price": 119.0,
+      "price": 49.0,
       "regular_price": 119.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "الساعات الذكية واكسسواراتها",
@@ -13124,7 +13124,7 @@
     },
     "99750713": {
       "name": "عدسات AmazingThing جالكسي s25 شفاف",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -13304,7 +13304,7 @@
     },
     "1020615757": {
       "name": "حماية شاشة ايفون 17 برو خصوصية ArmorPro نانو مطفي",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -13511,7 +13511,7 @@
     },
     "1056232081": {
       "name": "كفر حماية ماج سيف تيتان مقاوم للصدمات مع مسكة للايفون 16 - وردي",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -13630,7 +13630,7 @@
     },
     "1080961191": {
       "name": "كفر ايفون 17 برو Alot ماج سيف لون فضي حماية متينة",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -13712,7 +13712,7 @@
     },
     "1095312174": {
       "name": "حقيبة حماية جوال ضد الماء تيلسين",
-      "price": 239.0,
+      "price": 249.0,
       "regular_price": 299.0,
       "on_offer": true,
       "currency": "SAR",
@@ -13921,7 +13921,7 @@
     },
     "1123876586": {
       "name": "تسوق كفر كيبورد مينيمال للايباد 11 باللون الأسود بأفضل الأسعار",
-      "price": 179.0,
+      "price": 199.0,
       "regular_price": 249.0,
       "on_offer": true,
       "currency": "SAR",
@@ -14044,7 +14044,7 @@
     },
     "1142228784": {
       "name": "تسوق شاحن جداري JODA فولت بود 45 واط بمنفذين تايب سي - أسود الآن!",
-      "price": 89.0,
+      "price": 79.01,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -14465,7 +14465,7 @@
     },
     "1210211871": {
       "name": "تسوق بطارية متنقلة JODA TURBO 10000 ملي أمبير مع شحن سريع",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -14910,7 +14910,7 @@
     },
     "127830755": {
       "name": "اشتر كفر شفاف ايفون 17 ArmorPro D30 ماج سيف حماية قوية",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -15203,7 +15203,7 @@
     },
     "1326988165": {
       "name": "بكج ارمور برو ايفون 17 اير 4 في 1 مع حماية شاملة وجودة عالية",
-      "price": 69.0,
+      "price": 99.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -15340,7 +15340,7 @@
     },
     "1354712675": {
       "name": "حقيبة جوال ضد الماء دريب مزدوج الجيوب وسعة إضافية",
-      "price": 49.0,
+      "price": 39.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -15439,7 +15439,7 @@
     },
     "1371148304": {
       "name": "بكج حماية ArmorPro ايباد اير 11 كفر شفاف وحماية عدسات",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -15807,7 +15807,7 @@
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -16768,7 +16768,7 @@
     },
     "1576582507": {
       "name": "سلك راف باور سيلكون 60 واط تايب سي الى تايب سي 1.2 متر - اسود",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 49.0,
       "on_offer": true,
       "currency": "SAR",
@@ -16931,7 +16931,7 @@
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات ايربودز",
       "categories": [
         "اكسسوارات ايربودز",
@@ -17226,7 +17226,7 @@
     },
     "164304423": {
       "name": "ستاند جوال بيسوس قابل للطي بلون بنفسجي - تصميم عصري - تسوق اونلاين",
-      "price": 29.0,
+      "price": 39.0,
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
@@ -17259,7 +17259,7 @@
     },
     "16462775": {
       "name": "بطارية راف باور 10000 بشاشة عرض وقوة 20 واط بثلاثة منافذ - اسود",
-      "price": 89.0,
+      "price": 79.01,
       "regular_price": 159.0,
       "on_offer": true,
       "currency": "SAR",
@@ -17437,7 +17437,7 @@
     },
     "1675671434": {
       "name": "حقيبة جوال ضد الماء دريب حماية كاملة تحت الماء اسود",
-      "price": 49.0,
+      "price": 39.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -18085,7 +18085,7 @@
     },
     "1775427331": {
       "name": "اشتر حافظة سوائل ستانلس ستيل ماج سيف أخضر ستايل وراحة",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -18334,7 +18334,7 @@
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -18348,7 +18348,7 @@
     },
     "1815162273": {
       "name": "كفر حماية ماج سيف تيتان مقاوم للصدمات مع مسكة للايفون 16 برو",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -18637,7 +18637,7 @@
     },
     "1864994791": {
       "name": "حماية شاشة ايفون 17 برو ArmorPro D30 AR - خصوصية",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -18732,7 +18732,7 @@
     },
     "188275809": {
       "name": "تسوق قاعدة جوال دراجة هوائية من بيسوس - اسود اونلاين في السعودية",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -18827,7 +18827,7 @@
     },
     "1899874966": {
       "name": "قرص صلب ليكسار 600X سعة 2 تيرابايت USB 3.2 بسرعة 2000MB",
-      "price": 749.0,
+      "price": 799.0,
       "regular_price": 849.0,
       "on_offer": true,
       "currency": "SAR",
@@ -18857,7 +18857,7 @@
     },
     "1906232877": {
       "name": "ستاند بيسوس للسيارة على الديكور وعلى فتحة المكيف - اسود",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -18908,7 +18908,7 @@
     },
     "1915822751": {
       "name": "شاحن جداري راف باور 30 واط بمنفذ تايب سي اسود",
-      "price": 49.0,
+      "price": 39.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -19484,7 +19484,7 @@
     },
     "199889473": {
       "name": "تسوق بكج ثلاث اسلاك تايب سي JODA (1م-2م-3م) بأفضل الأسعار في السعودية",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -19745,7 +19745,7 @@
     },
     "2038482735": {
       "name": "تسوق ستاند جوال بيسوس قابل للطي - تصميم أنيق وعملي باللون الأبيض",
-      "price": 29.0,
+      "price": 39.0,
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
@@ -20476,7 +20476,7 @@
     },
     "220326359": {
       "name": "سماعات سبيكر بلوتوث ساوندكور Motion X500 - أزرق، اشترِ الآن!",
-      "price": 349.0,
+      "price": 379.01,
       "regular_price": 448.99,
       "on_offer": true,
       "currency": "SAR",
@@ -20491,7 +20491,7 @@
     },
     "22232032": {
       "name": "سماعة انكر ساوند كور بلوتوث Motion X500 وردي - اشتري الآن!",
-      "price": 349.0,
+      "price": 379.01,
       "regular_price": 448.99,
       "on_offer": true,
       "currency": "SAR",
@@ -20558,7 +20558,7 @@
     },
     "232885180": {
       "name": "شاحن لاسلكي بيلكن QI2 ثلاثة في واحد بقوة 15 واط قابل للطي - ابيض",
-      "price": 199.0,
+      "price": 269.0,
       "regular_price": 399.0,
       "on_offer": true,
       "currency": "SAR",
@@ -20686,11 +20686,11 @@
     },
     "25761206": {
       "name": "توصيلة كهرباء belkin بيلكن 8 منافذ مع 2 USB",
-      "price": 119.0,
+      "price": 139.0,
       "regular_price": 169.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -21638,7 +21638,7 @@
     },
     "39193746": {
       "name": "تسوق سلك تايب سي الى لايتنينق الومنيوم 1.8 متر - أسود الآن!",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -21706,7 +21706,7 @@
     },
     "403655510": {
       "name": "كفر ايباد a16 AmazingThing 11 انش - ازرق",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -21866,7 +21866,7 @@
     },
     "42672645": {
       "name": "كفر حماية Alot نوبل للايفون 17 برو ماكس - برتقالي",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -22058,9 +22058,9 @@
     },
     "454137439": {
       "name": "ميكروفون لاسلكي سارامونيك Blink100 B1 بسرعة 2.4 جيجا هرتز",
-      "price": 425.01,
+      "price": 349.0,
       "regular_price": 425.01,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ملحقات الصوت",
@@ -22245,7 +22245,7 @@
     },
     "49461661": {
       "name": "شاحن لاسلكي بيلكن Qi2 مغناطيسي قابل للطي بقوة 15 واط - اسود",
-      "price": 99.0,
+      "price": 119.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -22261,7 +22261,7 @@
     },
     "497002326": {
       "name": "حماية شاشة زجاجية خصوصية ArmorPro ايفون 16 برو ماكس",
-      "price": 79.01,
+      "price": 59.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -22437,7 +22437,7 @@
     },
     "517843138": {
       "name": "سوارة تتبع ذكية ليبرو LIB-A150H لمراقبة الصحة اسود",
-      "price": 219.01,
+      "price": 218.99,
       "regular_price": 249.0,
       "on_offer": true,
       "currency": "SAR",
@@ -22544,7 +22544,7 @@
     },
     "533596517": {
       "name": "كفر حماية Alot نوبل للايفون 17 برو - بني",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -22815,7 +22815,7 @@
     },
     "573076714": {
       "name": "كفر حماية ماج سيف مينيمال مقاوم للصدمات للايفون 16 برو ماكس - قوس قزح",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -22831,7 +22831,7 @@
     },
     "582188942": {
       "name": "كفر حماية كاملة ايفون 17 برو AmazingThing مينمال ماج سيف - اسود",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -22865,9 +22865,9 @@
     },
     "586305462": {
       "name": "تسوق ميكروفون سارامونيك Blink 500 ProX B8 لاسلكي لأربعة أشخاص الآن!",
-      "price": 1899.0,
+      "price": 1199.0,
       "regular_price": 1899.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -23112,7 +23112,7 @@
     },
     "629032315": {
       "name": "بكج حماية ArmorPro ايباد اير 13 كفر شفاف وحماية عدسات",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -23337,7 +23337,7 @@
     },
     "666561685": {
       "name": "تسوق ستاند بيسوس للجوال بخامة قوية - أسود في السعودية",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 49.0,
       "on_offer": true,
       "currency": "SAR",
@@ -23674,7 +23674,7 @@
     },
     "717370198": {
       "name": "قاعدة بيسوس ماج سيف مغناطيسيه دائريه لتثبيت الهاتف في السيارة",
-      "price": 29.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -24017,7 +24017,7 @@
     },
     "773714017": {
       "name": "حماية شاشة ايفون 17 برو ArmorPro نانو ستيكر مطفي",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -24035,7 +24035,7 @@
     },
     "776016258": {
       "name": "سلك AceFast تايب سي إلى يو اس بي 60 واط بطول 1.2 متر - تسوق اونلاين",
-      "price": 9.0,
+      "price": 19.0,
       "regular_price": 29.0,
       "on_offer": true,
       "currency": "SAR",
@@ -24052,7 +24052,7 @@
     },
     "779781775": {
       "name": "اشتر ميزان iStep رقمي ذكي أسود لتحليل جسم أدق يوميا",
-      "price": 109.0,
+      "price": 119.0,
       "regular_price": 299.0,
       "on_offer": true,
       "currency": "SAR",
@@ -24178,7 +24178,7 @@
     },
     "802679939": {
       "name": "سوار ساعة ابل AmazingThing تيتان سويفت لسلسلة 8 و45/4 - تسوق اونلاين",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -24510,7 +24510,7 @@
     },
     "853596556": {
       "name": "تسوق بكج ArmorPro اربعة في واحد لحماية ايفون 17 برو بأفضل سعر!",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -24527,7 +24527,7 @@
     },
     "860597293": {
       "name": "تسوق كفر حماية ايفون 17 برو AmazingThing رمادي بمسكة وستاند مميز",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -24626,7 +24626,7 @@
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات ايفون 17",
       "categories": [
         "اكسسوارات ايفون 17",
@@ -24784,7 +24784,7 @@
     },
     "904695201": {
       "name": "تسوق كاميرا مراقبة داخلية يوفي S350 بدقة 4K&amp;2K - جودة عالية وأفضل سعر",
-      "price": 429.0,
+      "price": 399.0,
       "regular_price": 559.0,
       "on_offer": true,
       "currency": "SAR",
@@ -24815,7 +24815,7 @@
     },
     "909233811": {
       "name": "تسوق ستاند جوال كيكو أخضر - دعم مثالي لجهازك المحمول الآن!",
-      "price": 49.0,
+      "price": 39.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -24945,7 +24945,7 @@
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -25088,7 +25088,7 @@
     },
     "948178394": {
       "name": "كفر ايفون 17 برو Alot ماج سيف لون برتقالي حماية متينة",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -25904,7 +25904,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -26032,7 +26032,7 @@
     },
     "1108262510": {
       "name": "تسوق بكج ArmorPro اربعة في واحد للايفون 17 اير بأسعار مميزة الآن!",
-      "price": 69.0,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -26159,7 +26159,7 @@
     },
     "1120284485": {
       "name": "تسوق ستاند جوال AceFast ماج سيف الأسود الأصلي بأفضل الأسعار الآن!",
-      "price": 29.0,
+      "price": 49.0,
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
@@ -26378,7 +26378,7 @@
     },
     "1150218120": {
       "name": "كفر حماية مع مسكة AmazingThing مينمال ماج سيف جالكسي S26 الترا - شفاف",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -27500,7 +27500,7 @@
       "regular_price": 699.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "أجهزة المنزل الذكية",
       "categories": [
         "أجهزة المنزل الذكية",
@@ -27754,7 +27754,7 @@
     },
     "1375160170": {
       "name": "استكشف سماعة العاب بيسوس جو بلاي ماكس سلكية ابيض راحة لعب",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 189.0,
       "on_offer": true,
       "currency": "SAR",
@@ -27903,7 +27903,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات ايفون 17",
       "categories": [
         "اكسسوارات ايفون 17",
@@ -28114,7 +28114,7 @@
     },
     "1432898229": {
       "name": "اشتر كاميرا سيارة داش كام VIOFO لتسجيل واضح وحماية",
-      "price": 1599.01,
+      "price": 1598.99,
       "regular_price": 1799.0,
       "on_offer": true,
       "currency": "SAR",
@@ -28163,7 +28163,7 @@
     },
     "1442140684": {
       "name": "بكج Armorpro D30 حماية 3 في 1 للايفون 17 (شفاف/أخضر)",
-      "price": 119.0,
+      "price": 129.0,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -28831,7 +28831,7 @@
     },
     "1554392397": {
       "name": "شاحن جداري راف باور 65 واط بمنفذ تايب سي - اسود",
-      "price": 99.0,
+      "price": 79.01,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -29001,7 +29001,7 @@
     },
     "1575541432": {
       "name": "سلة مهملات بيسوس المحمولة للسيارة - رمادي - تسوق اونلاين",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -29318,7 +29318,7 @@
     },
     "1619446175": {
       "name": "كاميرا Insta360 X5 حزمة Starter تصوير 360 بدقة 8K فائقة",
-      "price": 2399.0,
+      "price": 2199.0,
       "regular_price": 2499.0,
       "on_offer": true,
       "currency": "SAR",
@@ -29335,7 +29335,7 @@
     },
     "162155640": {
       "name": "تسوق شاحن سيارة AceFast 60 واط تايب سي وUSB-A - لون أسود",
-      "price": 19.0,
+      "price": 39.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -29458,7 +29458,7 @@
     },
     "1643340316": {
       "name": "شاحن سيارة راف باور 49 واط بايونير بمنفذ تايب سي ويو اس بي مع سلك",
-      "price": 79.01,
+      "price": 59.0,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -29784,7 +29784,7 @@
     },
     "1683455040": {
       "name": "تسوق حافظة سوائل دريب ستانلس ستيل مقاومة للصداء - أبيض مع ماج سيف",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -30823,7 +30823,7 @@
     },
     "1852805961": {
       "name": "اشتر كفر شفاف ايفون 17 برو ماكس ArmorPro حماية قوية",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -30985,7 +30985,7 @@
     },
     "1875411716": {
       "name": "وسادة ظهر للسيارة مع مسند الظهر من بيسوس - لون رمادي مريح",
-      "price": 59.0,
+      "price": 79.01,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -31247,7 +31247,7 @@
     },
     "1919939485": {
       "name": "كفر حماية ماج سيف مينيمال مقاوم للصدمات للايفون 16 برو - شفاف",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -31955,7 +31955,7 @@
     },
     "2020250369": {
       "name": "استكشف حافظة سوائل ستانلس ستيل ماج سيف وردي ستايل متين",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -32035,7 +32035,7 @@
     },
     "2034642941": {
       "name": "تسوق بطارية متنقلة JODA Halo 10 بسعة 10000 ملي أمبير بمزايا مميزة",
-      "price": 89.0,
+      "price": 69.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -32585,7 +32585,7 @@
     },
     "210719228": {
       "name": "تسوق بطارية متنقلة JODA TURBO 10000 ملي أمبير بقوة 30 واط",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -32777,7 +32777,7 @@
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -33456,7 +33456,7 @@
     },
     "304336431": {
       "name": "قلم بيسوس جولدن كوجل للشاشات الفضية - تسوق اونلاين",
-      "price": 29.0,
+      "price": 39.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -33774,7 +33774,7 @@
     },
     "355957297": {
       "name": "بطارية متنقلة AceFast سعة 20000 قوة 22.5 واط سلك مدمج اسود",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -34194,7 +34194,7 @@
     },
     "419119495": {
       "name": "تسوق كفر حماية ايفون 17 اير ArmorPro الشفاف لضمان الأمان والأناقة",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -34227,7 +34227,7 @@
     },
     "422605870": {
       "name": "تسوق ستاتد جوال دريب شفط مغناطسي قابل للطي باللون الأسود الآن",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -34322,7 +34322,7 @@
     },
     "43522438": {
       "name": "تسوق حقيبة حماية جوال ضد الماء بيسوس - وردي الآن!",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -34481,7 +34481,7 @@
     },
     "466884792": {
       "name": "كفر حماية ايفون 17 اير ArmorPro ماج سيف - شفاف",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -34497,7 +34497,7 @@
     },
     "469444779": {
       "name": "تسوق كفر حماية ايفون 17 برو ماكس AmazingThing غلامور فويلو برتقالي",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -34834,7 +34834,7 @@
     },
     "52310040": {
       "name": "تسوق سوار رياضي AmazingThing تيتان لساعة ابل 41 - بنفسجي رائع",
-      "price": 49.0,
+      "price": 69.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -34910,7 +34910,7 @@
     },
     "534023652": {
       "name": "شاحن راف باور للسفر 200 واط 3 منافذ تايب سي ومنفذ يو اس بي - اسود",
-      "price": 289.0,
+      "price": 269.0,
       "regular_price": 499.0,
       "on_offer": true,
       "currency": "SAR",
@@ -34960,7 +34960,7 @@
     },
     "538884172": {
       "name": "ستاند جوال بيسوس للدارجة الهوائية - اسود",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -34995,7 +34995,7 @@
       "regular_price": 349.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "معدات التصوير",
       "categories": [
         "معدات التصوير",
@@ -35133,7 +35133,7 @@
     },
     "568666331": {
       "name": "كفر ايفون 17 برو ماكس Alot ماج سيف لون بني حماية",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -35200,7 +35200,7 @@
     },
     "579900375": {
       "name": "منصة شحن برو بي سي بيلكن 4 منافذ 108 واط - أبيض بأسعار مميزة",
-      "price": 209.0,
+      "price": 199.0,
       "regular_price": 349.0,
       "on_offer": true,
       "currency": "SAR",
@@ -35628,7 +35628,7 @@
     },
     "662449573": {
       "name": "ميزان eufy P3 الذكي اللاسلكي لقياس الوزن بدقة",
-      "price": 199.0,
+      "price": 229.0,
       "regular_price": 299.0,
       "on_offer": true,
       "currency": "SAR",
@@ -36120,7 +36120,7 @@
     },
     "745541301": {
       "name": "ستاند جوال راف باور ماج سيف للسيارة بدوران 360 درجة",
-      "price": 49.0,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -36250,7 +36250,7 @@
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات السيارة",
       "categories": [
         "اكسسوارات السيارة",
@@ -36359,7 +36359,7 @@
     },
     "786260255": {
       "name": "كفر ايفون 17 برو Alot ماج سيف لون بني حماية متينة",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -36583,7 +36583,7 @@
     },
     "822256617": {
       "name": "تسوق حماية شاشة ايفون 17 برو AmazingThing زجاجية خصوصية مع أطراف سوداء",
-      "price": 59.0,
+      "price": 79.01,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -36911,7 +36911,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ايفون 16 واكسسواراته",
       "categories": [
         "ايفون 16 واكسسواراته",
@@ -37086,7 +37086,7 @@
     },
     "900949834": {
       "name": "كاميرا Insta360 X5 حزمة Essentials بدقة تصوير 8K",
-      "price": 2799.0,
+      "price": 2499.0,
       "regular_price": 2899.0,
       "on_offer": true,
       "currency": "SAR",
@@ -37377,9 +37377,9 @@
     },
     "946260155": {
       "name": "ميكروفون لاسلكي للكاميرات والأجهزة المحمولة من سارامونيك بمخرج USB-C",
-      "price": 1150.0,
+      "price": 1049.0,
       "regular_price": 1150.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "ملحقات الصوت",
@@ -38149,7 +38149,7 @@
     },
     "1084406893": {
       "name": "تسوق كفر حماية ايفون 17 برو AmazingThing غلامور ماج - ستاند أسود الآن!",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -39301,7 +39301,7 @@
     },
     "1269550264": {
       "name": "كفر حماية كاملة ايفون 17 برو ماكس AmazingThing مينمال ماج سيف - اسود",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -39624,7 +39624,7 @@
     },
     "1317366009": {
       "name": "بطارية متنقلة JODA سعة 20000 ملي امبير قوة 22.5 واط اسود",
-      "price": 99.0,
+      "price": 89.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -39781,7 +39781,7 @@
     },
     "1346853175": {
       "name": "قاعدة تبريد وشحن لاسلكي للجوال بيسوس ماج برو - اسود",
-      "price": 89.0,
+      "price": 99.0,
       "regular_price": 189.0,
       "on_offer": true,
       "currency": "SAR",
@@ -39847,7 +39847,7 @@
     },
     "1356210464": {
       "name": "تسوق كاميرا داش كام 70mai T800 بدقة 4K أمامية وخلفية في السعودية",
-      "price": 1349.0,
+      "price": 1399.0,
       "regular_price": 1569.0,
       "on_offer": true,
       "currency": "SAR",
@@ -39991,7 +39991,7 @@
     },
     "1379149504": {
       "name": "تسوق حماية شاشة ايفون 17 ArmorPro بستيكر مطفي عالية الآن!",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -40805,7 +40805,7 @@
     },
     "151013587": {
       "name": "تسوق حافظة سوائل دريب ستانلس ستيل مقاومة للصدأ - ماج سيف أسود",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -40855,7 +40855,7 @@
       "regular_price": 249.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -41124,7 +41124,7 @@
     },
     "1561085090": {
       "name": "شاحن سيارة تايب سي JODA بقوة 45 واط - احصل عليه الآن!",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -41524,7 +41524,7 @@
     },
     "1619642771": {
       "name": "تسوق حماية شاشة ايفون 17 AmazingThing زجاجي خصوصية بأطراف سوداء الآن!",
-      "price": 59.0,
+      "price": 79.01,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -41558,7 +41558,7 @@
     },
     "162378387": {
       "name": "تسوق حماية شاشة ايفون 17 برو ArmorPro مع ستيكر مطفي عالية",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -41817,7 +41817,7 @@
     },
     "166146531": {
       "name": "تسوق بطارية متنقلة JODA TURBO 10000 ملي أمبير مع شاشة عرض",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -42184,7 +42184,7 @@
     },
     "1711270552": {
       "name": "تسوق كفر محفظة ايفون 17 برو AmazingThing غلامور فويلو - اسود بأفضل سعر",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -42943,7 +42943,7 @@
     },
     "1841844420": {
       "name": "مسند ظهر للسيارة كومفورت رايد بيسوس - ازرق",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -43548,7 +43548,7 @@
     },
     "1933855476": {
       "name": "ستيكر AmazingThing رايدكس زجاجي كامل للايباد 12.9 - تسوق اونلاين",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -43672,7 +43672,7 @@
     },
     "1953533287": {
       "name": "استكشف كفر شفاف ايفون 17 اير ArmorPro D30 ماج سيف نحيف وآمن",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -43734,7 +43734,7 @@
     },
     "1963836029": {
       "name": "منفاخ هواء وكشاف بيسوس بوكيت قو برو - ابيض",
-      "price": 99.0,
+      "price": 49.0,
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
@@ -43862,7 +43862,7 @@
     },
     "1981371005": {
       "name": "كفر حماية ماج سيف مينيمال مقاوم للصدمات للايفون 16 برو ماكس - شفاف",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -44025,7 +44025,7 @@
     },
     "2004683812": {
       "name": "بكج حماية ArmorPro ايفون 17 برو كفر وشاشة وعدسات ازرق",
-      "price": 139.0,
+      "price": 149.01,
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
@@ -44580,7 +44580,7 @@
     },
     "2089981506": {
       "name": "سلك ابل تايب سي JODA سيليكون 60 واط بطول 1 متر - اشتري الآن!",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -44629,7 +44629,7 @@
     },
     "2094443326": {
       "name": "تسوق كفر حماية ايفون 17 اير ArmorPro ماج سيف شفاف بأفضل الأسعار!",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -44660,9 +44660,9 @@
     },
     "2099012651": {
       "name": "ميكروفونات لاسلكية سارامونيك 2.4 جيجا هرتز 128 بايت اسود",
-      "price": 669.0,
+      "price": 499.0,
       "regular_price": 669.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -44944,7 +44944,7 @@
     },
     "2146212365": {
       "name": "حماية شاشة ايفون 17 برو ماكس ArmorPro نانو ستيكر مطفي",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -44994,7 +44994,7 @@
     },
     "22334331": {
       "name": "سلك ايفون تايب سي اصلي 60 واط بطول 1 متر - ابيض، اطلبه الآن!",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -45089,7 +45089,7 @@
     },
     "238968366": {
       "name": "تسوق بطارية متنقلة JODA TURBO 10000 ملي أمبير بقوة 30 واط",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -45820,7 +45820,7 @@
     },
     "351806211": {
       "name": "تسوق بطارية نحيفة ماج سيف AceFast M12 شحن لاسلكي 20 واط",
-      "price": 89.0,
+      "price": 99.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -46026,7 +46026,7 @@
     },
     "381840780": {
       "name": "ميكروفون يو اس بي SR-MV2000 الأسود - مايك استديو احترافي",
-      "price": 229.0,
+      "price": 289.0,
       "regular_price": 379.01,
       "on_offer": true,
       "currency": "SAR",
@@ -46123,7 +46123,7 @@
     },
     "395412045": {
       "name": "تسوق كاميرا مراقبة خارجية يوفي E30 سولاكام 2K تعمل بالطاقة الشمسية",
-      "price": 399.0,
+      "price": 369.0,
       "regular_price": 599.0,
       "on_offer": true,
       "currency": "SAR",
@@ -46408,7 +46408,7 @@
     },
     "443904605": {
       "name": "تسوق كفر حماية ايفون 17 برو AmazingThing مع مسكة وستاند - أسود الآن!",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -46536,7 +46536,7 @@
     },
     "46292976": {
       "name": "تسوق وسادة كومفورت رايد بيسوس مسند رقبة للسيارة - لون رمادي",
-      "price": 49.0,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -46727,7 +46727,7 @@
     },
     "491923129": {
       "name": "بطارية متنقلة JODA سعة 20000 ملي امبير قوة 22.5 واط اسود",
-      "price": 99.0,
+      "price": 89.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -47224,7 +47224,7 @@
     },
     "562966603": {
       "name": "تسوق سوار سيليكون منقوش لساعة أبل 38/40 - رصاصي وأسود الآن!",
-      "price": 1.0,
+      "price": 9.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -47316,7 +47316,7 @@
     },
     "590584423": {
       "name": "بكج راف باور شاحن جداري تايب سي مع سلك تايب سي الى تايب سي - ابيض",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -47427,7 +47427,7 @@
     },
     "605886394": {
       "name": "تسوق كفر AmazingThing Switch 2 أسود شفاف بأفضل الأسعار وجودة عالية",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -47534,7 +47534,7 @@
     },
     "627705294": {
       "name": "شنظة كتف Alot كروس بودي - ازرق ورمادي",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -47793,7 +47793,7 @@
     },
     "669522600": {
       "name": "ستاند بيسوس ماج برو مغناطسيي على المكتب - اسود",
-      "price": 29.0,
+      "price": 39.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -48108,7 +48108,7 @@
     },
     "720472513": {
       "name": "حامل الجوال للسيارة بيسوس في المقعد الخلفي - اسود",
-      "price": 9.0,
+      "price": 19.0,
       "regular_price": 49.0,
       "on_offer": true,
       "currency": "SAR",
@@ -48355,7 +48355,7 @@
     },
     "757671683": {
       "name": "تسوق حماية شاشة ايفون 17 برو ماكس ArmorPro زجاجية خصوصية بأفضل سعر",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -48525,7 +48525,7 @@
     },
     "790045472": {
       "name": "سلكين راف باور تايب سي الى 1 متر 2 متر اسود",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
@@ -48604,7 +48604,7 @@
     },
     "804793177": {
       "name": "كفر حماية Alot نوبل للايفون 17 برو ماكس - اسود",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -48669,7 +48669,7 @@
     },
     "814341859": {
       "name": "شاحن سيارة AceFast B6 بقوة 63 واط - منفذ تايب سي وUSB - تسوق اونلاين",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -49009,7 +49009,7 @@
     },
     "86815710": {
       "name": "تسوق حماية شاشة ArmorPro زجاجية للايفون 15 برو ماكس بأفضل سعر",
-      "price": 79.01,
+      "price": 69.0,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -49078,7 +49078,7 @@
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات ايربودز",
       "categories": [
         "اكسسوارات ايربودز",
@@ -49322,7 +49322,7 @@
     },
     "920341851": {
       "name": "افضل منصة جودا هوم فولت 4 بطاريات وايرليس 10000 مل امبير",
-      "price": 379.01,
+      "price": 399.0,
       "regular_price": 459.0,
       "on_offer": true,
       "currency": "SAR",
@@ -49569,7 +49569,7 @@
     },
     "954224036": {
       "name": "تسوق بكج ArmorPro اربعة في واحد للايفون 17 اير - حماية متكاملة الآن!",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -49820,7 +49820,7 @@
     },
     "995628660": {
       "name": "اشتر داش كام 70mai M800 4K أمامي وخلفي وضوح وأمان",
-      "price": 649.0,
+      "price": 699.0,
       "regular_price": 799.0,
       "on_offer": true,
       "currency": "SAR",
@@ -49965,7 +49965,7 @@
     },
     "1017722831": {
       "name": "تسوق عدسة مجهر أبيكسل 200X مع ضوء LED ومرشح CPL بأفضل الأسعار",
-      "price": 89.0,
+      "price": 99.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -50257,7 +50257,7 @@
     },
     "1067036115": {
       "name": "تسوق بكج ArmorPro ٤ في ١ للايفون ١٧ برو مع حماية شاملة وجودة عالية",
-      "price": 69.0,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -50929,9 +50929,9 @@
     },
     "1160605642": {
       "name": "ميكروفون لاسلكي سارامونيك لشخصين تردد 2.4 جيجا هرتز احترافي",
-      "price": 619.0,
+      "price": 499.0,
       "regular_price": 619.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -51090,7 +51090,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -51102,7 +51102,7 @@
     },
     "1192455049": {
       "name": "تسوق حماية شاشة ايفون 17 برو ماكس AmazingThing استيكر زجاجي كامل",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -52314,7 +52314,7 @@
     },
     "1388006366": {
       "name": "كفر حماية ماج سيف مقاوم للصدمات مع مسكة للايفون 16 برو - اسود شفاف",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -52620,7 +52620,7 @@
     },
     "1437201379": {
       "name": "كفر حماية ايفون 17 برو ماكس AmazingThing مينمال ماج سيف - ازرق شفاف",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -52937,7 +52937,7 @@
     },
     "1502176480": {
       "name": "تسوق كاميرا سيارة داش كام 70mai T800 مع تقنية HDR ونظام GPS الآن!",
-      "price": 899.0,
+      "price": 949.0,
       "regular_price": 1149.0,
       "on_offer": true,
       "currency": "SAR",
@@ -53064,7 +53064,7 @@
     },
     "1519117236": {
       "name": "تسوق حافظة بيسوس ستايلس لقلم الايباد - ابيض اونلاين في السعودية",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
@@ -53141,7 +53141,7 @@
     },
     "1529923041": {
       "name": "سلك انكر باور لاين فلو تايب سي الى تايب سي 1.8 متر - ابيض",
-      "price": 29.0,
+      "price": 39.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -53194,7 +53194,7 @@
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -53302,7 +53302,7 @@
     },
     "1554871520": {
       "name": "ستاند شاحن جوال بالطاقة الشمسية للسيارة  مع مستشعر ذكي من بيسوس",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -53512,7 +53512,7 @@
     },
     "1586096812": {
       "name": "تسوق سلك AceFast قماشي 60 واط يو اس بي الى تايب سي - جودة عالية",
-      "price": 15.0,
+      "price": 19.0,
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
@@ -53997,7 +53997,7 @@
     },
     "1656987849": {
       "name": "سلك AceFast تايب سي إلى تايب سي 100 واط - كابل شحن - تسوق اونلاين",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 49.0,
       "on_offer": true,
       "currency": "SAR",
@@ -54381,7 +54381,7 @@
     },
     "1710306532": {
       "name": "كفر ماج سيف تيتان مقاوم للصدمات مع مسكة للايفون 16 برو ماكس - اسود",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -54512,7 +54512,7 @@
     },
     "1731980166": {
       "name": "شاحن 65 واط جداري JODA VoltPad بمنفذين تايب سي",
-      "price": 99.0,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -55297,7 +55297,7 @@
     },
     "1884747191": {
       "name": "سلك بيلكن القماشي - تايب سي إلى تايب سي - 100 واط - تسوق اونلاين",
-      "price": 59.0,
+      "price": 79.01,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -55870,7 +55870,7 @@
     },
     "1990049848": {
       "name": "شاحن راف باور 100 واط جداري نحيف بمنفذين تايب سي",
-      "price": 219.01,
+      "price": 218.99,
       "regular_price": 269.0,
       "on_offer": true,
       "currency": "SAR",
@@ -55948,7 +55948,7 @@
     },
     "2002787665": {
       "name": "سلك راف باور سيلكون 60 واط تايب سي الى تايب سي 1.2 متر - ابيض",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 49.0,
       "on_offer": true,
       "currency": "SAR",
@@ -56108,7 +56108,7 @@
     },
     "2035119659": {
       "name": "سلكين راف باور تايب سي الى 1 متر 2 متر ابيض",
-      "price": 39.0,
+      "price": 49.0,
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
@@ -56189,7 +56189,7 @@
     },
     "2049843023": {
       "name": "تسوق سلك AceFast C8-03 تايب سي الى تايب سي - جودة عالية وسرعة فائقة",
-      "price": 9.0,
+      "price": 19.0,
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
@@ -56352,7 +56352,7 @@
     },
     "2074116688": {
       "name": "تسوق قاعدة تثبيت بيسوس على المكيف - اسود اونلاين في السعودية",
-      "price": 9.0,
+      "price": 19.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -56511,7 +56511,7 @@
     },
     "2096481236": {
       "name": "شنظة كتف Alot كروس بودي - اخضر وبيج",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -56833,7 +56833,7 @@
     },
     "2145351780": {
       "name": "شاحن سيارة انكر 52 واط بمنفذ تايب سي ومنفذ يو اس بي",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -57410,7 +57410,7 @@
     },
     "298865476": {
       "name": "ماسك جوال للسيارة بيسوس ذهبي أونلاين في السعودية - احصل الان",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
@@ -57895,11 +57895,11 @@
     },
     "379878178": {
       "name": "قلم ايباد دريب ستايلس لون ابيض دقة عالية في الكتابة",
-      "price": 99.0,
+      "price": 109.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "اقلام الايباد",
       "categories": [
         "اقلام الايباد",
@@ -58246,7 +58246,7 @@
     },
     "431610059": {
       "name": "تسوق كفر للايباد AmazingThing تيتان برو اير 13 (M3) - أسود بأسعار",
-      "price": 109.0,
+      "price": 99.0,
       "regular_price": 159.0,
       "on_offer": true,
       "currency": "SAR",
@@ -58353,7 +58353,7 @@
     },
     "44839315": {
       "name": "أوكي شاحن سيارة 18 واط منفذ USB كوالكوم 3.0 - أسود",
-      "price": 39.0,
+      "price": 29.0,
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
@@ -58582,7 +58582,7 @@
     },
     "483448061": {
       "name": "حامل جوال Insta360 فلو 2 مع تتبع ذكي بالذكاء الاصطناعي ابيض",
-      "price": 569.0,
+      "price": 499.0,
       "regular_price": 599.0,
       "on_offer": true,
       "currency": "SAR",
@@ -58631,7 +58631,7 @@
     },
     "490813079": {
       "name": "كفر لاب توب لحماية الماك لوك برو 14 بوصه من يونيك",
-      "price": 69.0,
+      "price": 49.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -58712,7 +58712,7 @@
     },
     "503480893": {
       "name": "بطارية كبسولة AceFast M9 بقوة 20 واط بسعة 5000 ملي امبير - اسود",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
@@ -58836,7 +58836,7 @@
     },
     "52382650": {
       "name": "استكشف حافظة سوائل ستانلس ستيل ماج سيف برتقالي ستايل وعزل",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -58851,7 +58851,7 @@
     },
     "526852270": {
       "name": "بكج حماية ارمور برو ايفون 17 برو  شفاف 4 في 1",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -59196,7 +59196,7 @@
     },
     "577921133": {
       "name": "تسوق كفر حماية ايفون 17 ArmorPro الشفاف بأفضل الأسعار الآن!",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -59451,7 +59451,7 @@
     },
     "615520555": {
       "name": "كفر ايفون 17 برو ماكس Alot ماج سيف لون اسود حماية",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -59463,7 +59463,10 @@
         "اكسسوارات ايفون 17",
         "ايفون 17 واكسسواراته",
         "كفرات ايفون 17 برو ماكس",
-        "عروض مكعب"
+        "عروض مكعب",
+        "ايفون 18 واكسسواراته",
+        "اكسسوارات ايفون 18",
+        "كفرات ايفون 18 برو ماكس"
       ],
       "url": "https://mokab.com/كفر-حماية-alot-ماج-سيف-للايفون-17-برو-ماكس-اسود/p615520555",
       "sku": "6978301707734"
@@ -59581,7 +59584,7 @@
     },
     "634735702": {
       "name": "توصيلة بيلكن بـ 8 منافذ ومنفذ تايب سي PD 18 واط وUSB - تسوق اونلاين",
-      "price": 139.0,
+      "price": 169.0,
       "regular_price": 209.0,
       "on_offer": true,
       "currency": "SAR",
@@ -59648,7 +59651,7 @@
     },
     "649700215": {
       "name": "كفر حماية من الماء للجوال من بيسوس",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -59713,7 +59716,7 @@
     },
     "660108937": {
       "name": "اشتري كفر محفظة ايفون 17 برو ماكس AmazingThing غلامور فويلو - أسود",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -59961,7 +59964,7 @@
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "حماية شاشة ايباد",
       "categories": [
         "حماية شاشة ايباد",
@@ -60025,7 +60028,7 @@
     },
     "711973217": {
       "name": "توصيلة بيلكن بـ 6 منافذ طاقة ومنفذ تايب سي PD 18 واط - تسوق اونلاين",
-      "price": 139.0,
+      "price": 149.01,
       "regular_price": 189.0,
       "on_offer": true,
       "currency": "SAR",
@@ -60134,9 +60137,9 @@
     },
     "728708285": {
       "name": "ميكروفون لاسلكي Blink100 B2 مع ميزة تسجيل يصل إلى 10 ساعات من ساراموني",
-      "price": 614.0,
+      "price": 549.0,
       "regular_price": 614.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ملحقات الصوت",
@@ -60344,7 +60347,7 @@
     },
     "761165917": {
       "name": "مخدة الظهر للسيارة كومفورت رايد بيسوس - برتقالي بأسعار مميزة",
-      "price": 59.0,
+      "price": 79.01,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -60420,7 +60423,7 @@
     },
     "775415228": {
       "name": "بكج Armorpro D30 حماية 3 في 1 للايفون 17 (شفاف/بنفسجي)",
-      "price": 119.0,
+      "price": 129.0,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -60539,11 +60542,11 @@
     },
     "792296749": {
       "name": "راف باور اشتراك سيارة بطارية ومشغل سيارة 18000 ملي امبير - اسود",
-      "price": 399.0,
+      "price": 429.0,
       "regular_price": 499.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -60602,7 +60605,7 @@
     },
     "807808403": {
       "name": "كفر حماية Alot نوبل للايفون 17 برو ماكس - بني",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -60774,7 +60777,7 @@
     },
     "837538668": {
       "name": "كفر حماية Alot نوبل للايفون 17 برو - اسود",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -60791,7 +60794,7 @@
     },
     "839758194": {
       "name": "تسوق كفر حماية ArmorPro سوبر سليم شفاف للايفون 16 برو بأفضل سعر",
-      "price": 29.0,
+      "price": 39.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -61270,7 +61273,7 @@
     },
     "908155345": {
       "name": "تسوق قاعدة شحن 3 في 1 لاسلكية بيلكن برو مع ماج سيف وشاحن",
-      "price": 499.0,
+      "price": 448.99,
       "regular_price": 599.0,
       "on_offer": true,
       "currency": "SAR",
@@ -61746,7 +61749,7 @@
     },
     "979596671": {
       "name": "ستاند مكتبي بيسوس للجوال والايباد ابيض - احصل علية الان!",
-      "price": 59.0,
+      "price": 79.01,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -61761,7 +61764,7 @@
     },
     "985364268": {
       "name": "تسوق كفر حماية ايفون 17 ArmorPro ماج سيف الشفاف بأفضل الأسعار!",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -62054,7 +62057,7 @@
     },
     "104164628": {
       "name": "كفر ايفون 17 برو ماكس Alot ماج سيف لون برتقالي حماية",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -62201,7 +62204,7 @@
     },
     "1070647838": {
       "name": "تسوق بكج ArmorPro 4 في 1 للايفون 17 برو ماكس بأفضل الأسعار الآن!",
-      "price": 69.0,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -62874,7 +62877,7 @@
     },
     "1166945821": {
       "name": "كفر ايفون 17 برو ماكس Alot ماج سيف لون فضي حماية",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -63078,7 +63081,7 @@
     },
     "1198554605": {
       "name": "اشتر حافظة سوائل ستانلس ستيل ماج سيف بنفسجي عزل ممتاز",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -63236,7 +63239,7 @@
     },
     "1223503331": {
       "name": "كفر حماية ماج سيف تيتان مقاوم للصدمات مع مسكة للايفون 16 برو - رمادي",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -63996,7 +63999,7 @@
     },
     "1344860896": {
       "name": "تسوق كفر حماية ArmorPro سوبر سليم شفاف للايفون 16 برو ماكس الآن",
-      "price": 29.0,
+      "price": 39.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -64164,9 +64167,9 @@
     },
     "1370438573": {
       "name": "تسوق ميكروفونات سارامونيك الترا مزودجة لاسلكية بمستوى ضغط 130 ديسيبل",
-      "price": 1149.0,
+      "price": 899.0,
       "regular_price": 1149.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -64179,7 +64182,7 @@
     },
     "1373306596": {
       "name": "تسوق بكج ArmorPro ثلاثة في واحد لحماية الايفون 16 بلس بأفضل سعر",
-      "price": 99.0,
+      "price": 79.01,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -64230,7 +64233,7 @@
     },
     "1380809685": {
       "name": "استكشف شاحن جداري جودا موبي 100 واط 4 منافذ تايب سي",
-      "price": 169.0,
+      "price": 149.01,
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
@@ -64470,7 +64473,7 @@
     },
     "1420916144": {
       "name": "تسوق حماية شاشة ايفون 17 اير ArmorPro مع ستيكر مطفي عالية",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -64629,7 +64632,7 @@
     },
     "1452571716": {
       "name": "حلقة مغناطيسية و حلقة معدنية للجوال دريب - اسود",
-      "price": 29.0,
+      "price": 19.0,
       "regular_price": 49.0,
       "on_offer": true,
       "currency": "SAR",
@@ -65076,7 +65079,7 @@
     },
     "1526195510": {
       "name": "بطارية متنقلة JODA سعة 10000 ملي امبير قوة 22.5 واط اسود",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -65238,7 +65241,7 @@
       "regular_price": 189.0,
       "on_offer": false,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -65719,7 +65722,7 @@
     },
     "1642461796": {
       "name": "شاحن جداري تايب سي JODA بقوة 30 واط - احصل عليه الآن!",
-      "price": 59.0,
+      "price": 49.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -66078,7 +66081,7 @@
     },
     "1695768456": {
       "name": "بكج Armorpro D30 حماية 3 في 1 للايفون 17 (شفاف/أزرق)",
-      "price": 119.0,
+      "price": 129.0,
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
@@ -66511,7 +66514,7 @@
     },
     "1779216011": {
       "name": "تسوق حماية شاشة ArmorPro زجاجية للايفون 15 برو - أفضل جودة!",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
@@ -66744,7 +66747,7 @@
     },
     "181753137": {
       "name": "تسوق حماية شاشة ايفون 17 اير AmazingThing ستيكر زجاجي بأطراف سوداء",
-      "price": 39.0,
+      "price": 69.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -66870,9 +66873,9 @@
     },
     "1846173756": {
       "name": "مايك لاسلكي للجوال سارامونيك Blink500 Q3  بسرعة 2.4 جيجا هرتز",
-      "price": 785.0,
+      "price": 649.0,
       "regular_price": 785.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "ملحقات الصوت",
@@ -67018,7 +67021,7 @@
     },
     "1867186328": {
       "name": "كفر ايفون 17 برو Alot ماج سيف لون اسود حماية متينة",
-      "price": 79.01,
+      "price": 89.0,
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
@@ -67076,7 +67079,7 @@
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -67090,7 +67093,7 @@
     },
     "1876050920": {
       "name": "تسوق مسكة خاتم بيسوس - ذهبي اونلاين في السعودية",
-      "price": 9.0,
+      "price": 19.0,
       "regular_price": 29.0,
       "on_offer": true,
       "currency": "SAR",
@@ -67596,7 +67599,7 @@
     },
     "1957306119": {
       "name": "بطارية متنقلة AceFast سعة 10000 ملي امبير قوة 20 واط سلك مدمج",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -67690,7 +67693,7 @@
     },
     "1972711446": {
       "name": "سلك بيلكن قماشي تايب سي تو تايب سي 100 واط 2 متر - اسود",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -67936,7 +67939,7 @@
     },
     "2003226492": {
       "name": "ستاند بيسوس ماج برو مغناطسيي على المكتب - ابيض",
-      "price": 29.0,
+      "price": 39.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -68454,7 +68457,7 @@
     },
     "2090122505": {
       "name": "سلك شاحن ايفون اصلي تايب سي 60 واط 1 متر رمادي - احصل عليه الآن!",
-      "price": 19.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -68472,7 +68475,7 @@
     },
     "2091991537": {
       "name": "تسوق قاعدة تثبيت بيسوس على الديكور - اسود اونلاين في السعودية",
-      "price": 9.0,
+      "price": 19.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -68537,7 +68540,7 @@
     },
     "2097862144": {
       "name": "تسوق كفر حماية ايفون 17 برو AmazingThing غلامور ماج مع ستاند برتقالي",
-      "price": 59.0,
+      "price": 69.0,
       "regular_price": 139.0,
       "on_offer": true,
       "currency": "SAR",
@@ -68790,7 +68793,7 @@
     },
     "213608521": {
       "name": "كفر حماية ايفون 17 ArmorPro ماج سيف - شفاف",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
@@ -68998,7 +69001,7 @@
     },
     "237916999": {
       "name": "تسوق مايك تايب سي لاسلكي صغير سارامونيك اونلاين في السعودية",
-      "price": 349.0,
+      "price": 369.0,
       "regular_price": 499.0,
       "on_offer": true,
       "currency": "SAR",
@@ -69092,7 +69095,7 @@
     },
     "253010922": {
       "name": "شاحن سيارة راف باور بايونير 20 واط بمنفذ تايب سي مع سلك - اسود",
-      "price": 49.0,
+      "price": 39.0,
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
@@ -69563,7 +69566,7 @@
     },
     "316588363": {
       "name": "ستاند جوال AceFast ماج سيف شحن لاسلكي 15 واط رمادي انيق",
-      "price": 89.0,
+      "price": 79.01,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -69595,7 +69598,7 @@
     },
     "320547169": {
       "name": "سوارة تتبع ذكية ليبرو LIB-A150H لمراقبة الصحة بيج",
-      "price": 219.01,
+      "price": 218.99,
       "regular_price": 249.0,
       "on_offer": true,
       "currency": "SAR",
@@ -70692,7 +70695,7 @@
     },
     "492966622": {
       "name": "حلقة مغناطيسية و حلقة معدنية للتابلت دريب - اسود",
-      "price": 39.0,
+      "price": 29.0,
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
@@ -71418,7 +71421,7 @@
     },
     "605144873": {
       "name": "شاحن لاسلكي بيلكن QI2 قابل للطي 3 في 1 بقوة 15 واط - اسود",
-      "price": 199.0,
+      "price": 269.0,
       "regular_price": 399.0,
       "on_offer": true,
       "currency": "SAR",
@@ -71434,7 +71437,7 @@
     },
     "607637296": {
       "name": "تسوق اداة الفرنش بريس من الزجاج - أحمر اونلاين في السعودية",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
@@ -71584,7 +71587,7 @@
     },
     "62961892": {
       "name": "عصا سيلفي دريب مغناطيسية مع حامل وريموت تحكم - أسود",
-      "price": 99.0,
+      "price": 109.0,
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
@@ -72473,7 +72476,7 @@
     },
     "77946652": {
       "name": "تسوق كفر حماية ايفون 17 برو ماكس AmazingThing تيتان ماكس - هايبرد",
-      "price": 119.0,
+      "price": 109.0,
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
@@ -73199,7 +73202,7 @@
     },
     "910301397": {
       "name": "حماية شاشة زجاجية خصوصية ArmorPro ايفون 16",
-      "price": 49.0,
+      "price": 59.0,
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
@@ -73264,7 +73267,7 @@
     },
     "921519274": {
       "name": "فيش ثلاثي شاحن راف باور بايونير ميني 20 واط بمنفذين USB - ابيض",
-      "price": 69.0,
+      "price": 59.0,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -73733,7 +73736,7 @@
     },
     "994241814": {
       "name": "حماية كاميرا ايفون 17 برو وبرو ماكس للعدسات الخلفية ArmorPro",
-      "price": 49.0,
+      "price": 29.0,
       "regular_price": 69.0,
       "on_offer": true,
       "currency": "SAR",
@@ -73764,7 +73767,7 @@
     },
     "999487948": {
       "name": "اشتر ميزان رقمي ذكي iStep أبيض قراءة دقيقة وشاشة واضحة",
-      "price": 109.0,
+      "price": 119.0,
       "regular_price": 299.0,
       "on_offer": true,
       "currency": "SAR",
@@ -73888,7 +73891,7 @@
     },
     "1581246879": {
       "name": "تسوق فيش سفر JODA TOUR بقوة 70 واط بأربع منافذ تايب سي ويو اس بي",
-      "price": 139.0,
+      "price": 129.0,
       "regular_price": 229.0,
       "on_offer": true,
       "currency": "SAR",
@@ -73904,11 +73907,11 @@
     },
     "984842204": {
       "name": "توصيلة بيلكن 4 منافذ طاقة - الاصدار الثاني - بدون USB",
-      "price": 89.0,
+      "price": 99.0,
       "regular_price": 109.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "توصيلات كهربائية",
       "categories": [
         "توصيلات كهربائية",
@@ -73936,7 +73939,7 @@
     },
     "1154119194": {
       "name": "اشتري كفر AmazingThing مينيمال للايباد 11 - رمادي فاتح بأفضل سعر",
-      "price": 69.0,
+      "price": 79.01,
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
@@ -73951,7 +73954,7 @@
     },
     "2020767873": {
       "name": "تسوق توصيلة بيلكن 8 منافذ بقوة 30 واط اونلاين في السعودية",
-      "price": 159.0,
+      "price": 199.0,
       "regular_price": 229.0,
       "on_offer": true,
       "currency": "SAR",
