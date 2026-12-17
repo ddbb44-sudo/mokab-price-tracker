@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:54:49.970668+00:00",
+  "generated_at": "2026-12-17T11:08:19.905753+00:00",
   "products": {
     "1857906077": {
       "name": "سكوتر الكهربائي NAVEE V25i Pro بسرعة 25 كم/ساعة وموتور 300 واط",
@@ -4038,7 +4038,7 @@
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "حماية شاشة الأجهزة",
       "categories": [
         "حماية شاشة الأجهزة",
@@ -5267,8 +5267,7 @@
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
-        "توصيلات كهربائية",
-        "اكسبرس"
+        "توصيلات كهربائية"
       ],
       "url": "https://mokab.com/توصيلة-بيلكن-6-منافذ-طاقه-بمنفذين-usb/p1707595700",
       "sku": "745883793068"
@@ -5535,7 +5534,6 @@
       "categories": [
         "الشواحن والمنصات",
         "شاحن سيارة",
-        "اكسبرس",
         "اكسسوارات السيارة",
         "شواحن السيارة"
       ],
@@ -6934,7 +6932,7 @@
       "regular_price": 89.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -8154,6 +8152,7 @@
       "categories": [
         "الأجهزة الإلكترونية",
         "فلاشات ميموري",
+        "اكسبرس",
         "اكسسوارات الداش كام"
       ],
       "url": "https://mokab.com/بطاقة-ذاكرة-256-جيجا-لكسار-high-performance-633x-بسرعة-قراءة-170ميجابايت---ثانية-وسرعة-كتابة-45/p220110038",
@@ -9212,7 +9211,7 @@
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات ايفون 17",
       "categories": [
         "اكسسوارات ايفون 17",
@@ -9896,7 +9895,7 @@
       "regular_price": 2099.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الاجهزة الذكية",
       "categories": [
         "الاجهزة الذكية",
@@ -16967,7 +16966,7 @@
       "regular_price": 699.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الأجهزة الإلكترونية",
       "categories": [
         "الأجهزة الإلكترونية",
@@ -18917,8 +18916,9 @@
       "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
-      "category": "اكسسوارات السيارة",
+      "category": "اكسبرس",
       "categories": [
+        "اكسبرس",
         "اكسسوارات السيارة",
         "قواعد السيارة"
       ],
@@ -19618,7 +19618,7 @@
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "ملحقات الصوت",
       "categories": [
         "ملحقات الصوت",
@@ -19799,6 +19799,7 @@
       "categories": [
         "الأجهزة الإلكترونية",
         "فلاشات ميموري",
+        "اكسبرس",
         "اكسسوارات الداش كام"
       ],
       "url": "https://mokab.com/سانديسك-high-endurance-بطاقة-ذاكرة-256-جيجابايت-4k-بسرعة-100-ميجابايت-ثانية/p2052131179",
@@ -20659,8 +20660,7 @@
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
-        "توصيلات كهربائية",
-        "اكسبرس"
+        "توصيلات كهربائية"
       ],
       "url": "https://mokab.com/توصيلة-بيلكن-8-منافذ-طاقه-بمنفذين-usb/p25761206",
       "sku": "745883793075"
@@ -23038,7 +23038,7 @@
     },
     "624413522": {
       "name": "اشتر علبة هدايا كاميرا فوجي فيلم انستاكس ميني 12 بنفسجي",
-      "price": 499.0,
+      "price": 439.0,
       "regular_price": 579.0,
       "on_offer": true,
       "currency": "SAR",
@@ -24588,7 +24588,7 @@
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "اكسسوارات ايفون 17",
       "categories": [
         "اكسسوارات ايفون 17",
@@ -27769,7 +27769,6 @@
       "categories": [
         "ستاندات وقواعد",
         "حامل جوال للسيارة",
-        "اكسبرس",
         "اكسسوارات السيارة",
         "قواعد السيارة"
       ],
@@ -29532,8 +29531,9 @@
       "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
-      "category": "اكسسوارات السيارة",
+      "category": "اكسبرس",
       "categories": [
+        "اكسبرس",
         "اكسسوارات السيارة",
         "ملحقات متعددة للسيارة",
         "اكسسوارات الداش كام"
@@ -30392,7 +30392,6 @@
       "categories": [
         "ملحقات الصوت",
         "سماعات",
-        "اكسبرس",
         "ايربودز"
       ],
       "url": "https://mokab.com/سماعة-ابل-ايربودز-الجيل-الثالث-ماق-سيف-ابيض/p1787613583",
@@ -38191,7 +38190,7 @@
       "regular_price": 1999.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "ملحقات الصوت",
       "categories": [
         "ملحقات الصوت",
@@ -39392,7 +39391,8 @@
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
-        "كيبل تايب سي USB Type C"
+        "كيبل تايب سي USB Type C",
+        "اكسبرس"
       ],
       "url": "https://mokab.com/سلك-ابل-ووفن-يو-اس-بي-سي-الى-يو-اس-بي-سي-سلك-شحن-ونقل-بيانات-متر/p1290716640",
       "sku": "194253494843"
@@ -39894,8 +39894,9 @@
       "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
-      "category": "معدات التصوير",
+      "category": "اكسبرس",
       "categories": [
+        "اكسبرس",
         "معدات التصوير",
         "ملحقات",
         "فوجي"
@@ -52303,8 +52304,7 @@
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
-        "توصيلات كهربائية",
-        "اكسبرس"
+        "توصيلات كهربائية"
       ],
       "url": "https://mokab.com/توصيلة-بيلكن-4-منافذ-طاقه-بمنفذين-usb/p1398158519",
       "sku": "745883793044"
@@ -55149,7 +55149,7 @@
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "الأجهزة الإلكترونية",
       "categories": [
         "الأجهزة الإلكترونية",
@@ -55465,7 +55465,7 @@
       "regular_price": 1199.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "ملحقات الصوت",
       "categories": [
         "ملحقات الصوت",
@@ -57303,7 +57303,7 @@
     },
     "297445253": {
       "name": "كاميرا فوجي فيلم إنستاكس وايد ايفو هجينة فورية اسود",
-      "price": 1399.0,
+      "price": 1299.01,
       "regular_price": 1999.0,
       "on_offer": true,
       "currency": "SAR",
@@ -64960,7 +64960,6 @@
       "categories": [
         "الأجهزة الإلكترونية",
         "أجهزة متعددة الاستخدام",
-        "اكسبرس",
         "اكسسوارات السيارة",
         "منفاخ عجلات السيارة"
       ],
@@ -66988,7 +66987,7 @@
       "regular_price": 39.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -67190,8 +67189,9 @@
       "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
-      "category": "اكسسوارات السيارة",
+      "category": "اكسبرس",
       "categories": [
+        "اكسبرس",
         "اكسسوارات السيارة",
         "ملحقات Carplay"
       ],
@@ -70497,7 +70497,7 @@
     },
     "47432712": {
       "name": "اشتر علبة هدايا كاميرا فوجي فيلم انستاكس ميني 12",
-      "price": 499.0,
+      "price": 439.0,
       "regular_price": 579.0,
       "on_offer": true,
       "currency": "SAR",
@@ -71520,7 +71520,7 @@
       "regular_price": 2099.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الاجهزة الذكية",
       "categories": [
         "الاجهزة الذكية",
@@ -73906,8 +73906,8 @@
     }
   },
   "coverage": {
-    "scanned": 4537,
-    "gone": 455,
+    "scanned": 4539,
+    "gone": 453,
     "failed": 7,
     "percent": 99.85
   },
