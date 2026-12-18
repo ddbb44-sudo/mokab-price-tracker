@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:08:19.905753+00:00",
+  "generated_at": "2026-12-18T11:13:13.650697+00:00",
   "products": {
     "1857906077": {
       "name": "سكوتر الكهربائي NAVEE V25i Pro بسرعة 25 كم/ساعة وموتور 300 واط",
@@ -888,7 +888,7 @@
     },
     "1027413143": {
       "name": "داش كام DDPAi N5 Dual امامية وخلفية 4K مع 4G وذاكرة 32GB",
-      "price": 729.0,
+      "price": 679.01,
       "regular_price": 899.0,
       "on_offer": true,
       "currency": "SAR",
@@ -11537,7 +11537,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -18531,9 +18531,9 @@
     },
     "1854151155": {
       "name": "استمتع بابل ايباد برو 11 انش 512 جيجا M5 فضي",
-      "price": 6899.0,
+      "price": 7399.0,
       "regular_price": 7399.0,
-      "on_offer": true,
+      "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
       "category": "الاجهزة الذكية",
@@ -19763,7 +19763,7 @@
       "regular_price": 499.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -23285,7 +23285,7 @@
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات الأجهزة",
       "categories": [
         "كفرات الأجهزة",
@@ -25927,7 +25927,7 @@
     },
     "1098197779": {
       "name": "علبة هدايا انستاكس ميني 12 فوجي فيلم",
-      "price": 499.0,
+      "price": 439.0,
       "regular_price": 579.0,
       "on_offer": true,
       "currency": "SAR",
@@ -43954,7 +43954,7 @@
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات وحماية الشاشة",
       "categories": [
         "كفرات وحماية الشاشة",
@@ -46508,7 +46508,7 @@
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -49344,7 +49344,7 @@
       "regular_price": 199.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات الأجهزة",
       "categories": [
         "كفرات الأجهزة",
@@ -50516,7 +50516,7 @@
       "regular_price": 399.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "out of stock",
+      "availability": "in stock",
       "category": "ملحقات الصوت",
       "categories": [
         "ملحقات الصوت",
@@ -51391,7 +51391,7 @@
       "regular_price": 99.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات السيارة",
       "categories": [
         "اكسسوارات السيارة",
@@ -62473,7 +62473,7 @@
       "regular_price": 189.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "كفرات وحماية الشاشة",
       "categories": [
         "كفرات وحماية الشاشة",
@@ -65146,7 +65146,7 @@
       "regular_price": 189.0,
       "on_offer": false,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الشواحن والمنصات",
       "categories": [
         "الشواحن والمنصات",
@@ -68775,7 +68775,7 @@
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -73906,18 +73906,41 @@
     }
   },
   "coverage": {
-    "scanned": 4539,
-    "gone": 453,
-    "failed": 7,
-    "percent": 99.85
+    "scanned": 4520,
+    "gone": 449,
+    "failed": 30,
+    "percent": 99.34
   },
   "unread": [
+    "1040489986",
     "1315627009",
     "1712480781",
     "269468397",
     "402282285",
     "508425901",
     "944821777",
-    "979903491"
+    "947030630",
+    "948178394",
+    "950100368",
+    "951460712",
+    "953550849",
+    "955916471",
+    "960110003",
+    "961910308",
+    "964443055",
+    "966169176",
+    "970082876",
+    "973300149",
+    "975658269",
+    "976402396",
+    "978491450",
+    "979903491",
+    "980005431",
+    "98428675",
+    "98729268",
+    "98929973",
+    "991348619",
+    "994333853",
+    "998269669"
   ]
 }
