@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:58:05.667889+00:00",
+  "generated_at": "2026-12-22T12:10:01.009265+00:00",
   "products": {
     "1857906077": {
       "name": "سكوتر الكهربائي NAVEE V25i Pro بسرعة 25 كم/ساعة وموتور 300 واط",
@@ -136,6 +136,7 @@
       "categories": [
         "ستاندات وقواعد",
         "ستاندات التابلت والجوال",
+        "اكسبرس",
         "اكسسوارات السيارة",
         "قواعد السيارة"
       ],
@@ -927,8 +928,7 @@
       "categories": [
         "الشواحن والمنصات",
         "بطارية متنقلة",
-        "عروض مكعب",
-        "عروض STC Bank"
+        "عروض مكعب"
       ],
       "url": "https://mokab.com/بطارية-انكر-بسعة-10000-ملي-امبير-بقوة-30-واط-بمنفذ-تايب-سي-مع-سلك-مدمج-تايب-سي-اسود/p1003370798",
       "sku": "194644201081"
@@ -2609,8 +2609,9 @@
       "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
-      "category": "اكسسوارات السيارة",
+      "category": "اكسبرس",
       "categories": [
+        "اكسبرس",
         "اكسسوارات السيارة"
       ],
       "url": "https://mokab.com/مظلة-دريب-للحماية-الشمسية-للزجاج-الامامي-للسيارة-صغير-اسود/p12798873",
@@ -9895,7 +9896,7 @@
       "regular_price": 2099.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الاجهزة الذكية",
       "categories": [
         "الاجهزة الذكية",
@@ -10052,7 +10053,7 @@
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -14457,9 +14458,9 @@
     },
     "1214006161": {
       "name": "كاميرا dji action 6 Osmo ادفنشر كومبو تصوير احترافي",
-      "price": 2219.01,
+      "price": 1859.0,
       "regular_price": 2219.01,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "معدات التصوير",
@@ -14765,7 +14766,7 @@
       "regular_price": 59.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اجهزة التتبع واكسسواراتها",
       "categories": [
         "اجهزة التتبع واكسسواراتها"
@@ -15510,8 +15511,7 @@
       "categories": [
         "الشواحن والمنصات",
         "شواحن جدارية",
-        "عروض مكعب",
-        "عروض STC Bank"
+        "عروض مكعب"
       ],
       "url": "https://mokab.com/فيش-سفر-انكر-متعدد-المداخل-بقوة-65-واط-بمنفذ-يو-اس-بي-ومنفذين-تايب-سي/p1384456033",
       "sku": "194644226893"
@@ -22841,9 +22841,9 @@
     },
     "589100750": {
       "name": "اشتر كاميرا DJI اوسمو 360 ستاندرد كومبو تصوير بجودة عالية",
-      "price": 1990.01,
+      "price": 1589.0,
       "regular_price": 1990.01,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -22857,9 +22857,9 @@
     },
     "594219785": {
       "name": "اشتر كاميرا DJI اوسمو 360 ادفنشر كومبو تصوير شامل بجودة",
-      "price": 2689.0,
+      "price": 2149.01,
       "regular_price": 2689.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "in stock",
       "category": "معدات التصوير",
@@ -23379,7 +23379,7 @@
       "regular_price": 119.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "وصلات وكيابل",
       "categories": [
         "وصلات وكيابل",
@@ -25931,7 +25931,7 @@
       "regular_price": 579.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "معدات التصوير",
       "categories": [
         "معدات التصوير",
@@ -27764,7 +27764,7 @@
       "regular_price": 79.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -32625,8 +32625,8 @@
     },
     "2118532290": {
       "name": "افلام فوجي انستاكس ميني فورية (20 ورقة) بأفضل الأسعار",
-      "price": 79.01,
-      "regular_price": 79.01,
+      "price": 89.0,
+      "regular_price": 89.0,
       "on_offer": false,
       "currency": "SAR",
       "availability": "in stock",
@@ -34318,7 +34318,7 @@
       "regular_price": 179.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "ستاندات وقواعد",
       "categories": [
         "ستاندات وقواعد",
@@ -38796,7 +38796,7 @@
       "regular_price": 149.01,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات ايفون 17",
       "categories": [
         "اكسسوارات ايفون 17",
@@ -44901,9 +44901,9 @@
     },
     "22108391": {
       "name": "اشتر ترايبود DJI اوسمو موبايل 8 لثبات تصوير احترافي",
-      "price": 589.0,
+      "price": 519.0,
       "regular_price": 589.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "معدات التصوير",
@@ -46031,7 +46031,7 @@
       "regular_price": 129.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "اكسسوارات ايربودز",
       "categories": [
         "اكسسوارات ايربودز",
@@ -50741,8 +50741,7 @@
       "category": "الأجهزة الإلكترونية",
       "categories": [
         "الأجهزة الإلكترونية",
-        "اجهزة التتبع واكسسواراتها",
-        "عروض STC Bank"
+        "اجهزة التتبع واكسسواراتها"
       ],
       "url": "https://mokab.com/ابل-ايرتاغ-الجيل-الثاني-قطعة-واحدة-لتتبع-ذكي-وسهل/p1145327625",
       "sku": "195951040462"
@@ -51625,7 +51624,7 @@
       "regular_price": 1199.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الأجهزة الإلكترونية",
       "categories": [
         "الأجهزة الإلكترونية",
@@ -55107,8 +55106,7 @@
         "معدات التصوير",
         "كاميرات",
         "فوجي",
-        "عروض مكعب",
-        "عروض STC Bank"
+        "عروض مكعب"
       ],
       "url": "https://mokab.com/كاميرا-وطابعة-فوجي-فيلم-إنستاكس-ميني-ايفو-الهجينة-الفورية-بني/p1864183714",
       "sku": "4547410520118"
@@ -62962,7 +62960,7 @@
       "regular_price": 249.0,
       "on_offer": true,
       "currency": "SAR",
-      "availability": "in stock",
+      "availability": "out of stock",
       "category": "الأجهزة الإلكترونية",
       "categories": [
         "الأجهزة الإلكترونية",
@@ -65594,9 +65592,9 @@
     },
     "1635876569": {
       "name": "اشتر كاميرا DJI اوسمو اكشن 5 برو ادفنشر كومبو تصوير مغامرات",
-      "price": 1929.0,
+      "price": 1759.01,
       "regular_price": 1929.0,
-      "on_offer": false,
+      "on_offer": true,
       "currency": "SAR",
       "availability": "out of stock",
       "category": "معدات التصوير",
@@ -73906,18 +73904,87 @@
     }
   },
   "coverage": {
-    "scanned": 4539,
-    "gone": 453,
-    "failed": 7,
-    "percent": 99.85
+    "scanned": 4478,
+    "gone": 445,
+    "failed": 76,
+    "percent": 98.33
   },
   "unread": [
+    "1040489986",
     "1315627009",
     "1712480781",
     "269468397",
     "402282285",
     "508425901",
+    "84085434",
+    "842365224",
+    "843255059",
+    "844282395",
+    "847250071",
+    "848144534",
+    "851702092",
+    "853596556",
+    "857099293",
+    "860597293",
+    "862555231",
+    "86540936",
+    "866522153",
+    "869284681",
+    "8724540",
+    "875841530",
+    "879025455",
+    "881154253",
+    "882339939",
+    "885939729",
+    "887839945",
+    "889806231",
+    "892746101",
+    "89620643",
+    "898544089",
+    "900901360",
+    "901951017",
+    "903173083",
+    "904695201",
+    "907086473",
+    "909233811",
+    "914925390",
+    "916879583",
+    "919424994",
+    "9209816",
+    "923181169",
+    "924541593",
+    "926475907",
+    "929470266",
+    "932213682",
+    "93643666",
+    "938078067",
+    "940148288",
+    "942099543",
+    "94447386",
     "944821777",
-    "979903491"
+    "945429432",
+    "947030630",
+    "948178394",
+    "950100368",
+    "951460712",
+    "953550849",
+    "955916471",
+    "960110003",
+    "961910308",
+    "964443055",
+    "966169176",
+    "970082876",
+    "973300149",
+    "975658269",
+    "976402396",
+    "978491450",
+    "979903491",
+    "980005431",
+    "98428675",
+    "98729268",
+    "98929973",
+    "991348619",
+    "994333853",
+    "998269669"
   ]
 }
